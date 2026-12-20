@@ -1,646 +1,164 @@
-<!DOCTYPE html>
-<html lang="fr" class="scroll-smooth">
+<!doctype html>
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yotham Pinto Monteiro - Portfolio Tech & Data</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
-
-    <style>
-        :root {
-            --bg-dark: #0d0d0d;
-            --orange: #F97316;
-            --green: #00c896;
-            --blue: #3b82f6;
-        }
-        
-        body {
-            font-family: 'Inter', sans-serif;
-            background-color: var(--bg-dark);
-        }
-
-        .reveal {
-            opacity: 0;
-            transform: translateY(2rem);
-            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
-        }
-        
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        ::selection {
-            background-color: rgba(244, 244, 245, 0.15);
-            color: #f4f4f5;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yotham Pinto Monteiro · Expert technique GLPI et Qlik Sense</title>
+<meta name="description" content="Expert technique GLPI et Qlik Sense : mise en place de GLPI pour des collectivités et des entreprises, du cadrage à la formation des équipes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#0b0b0c}
+a{color:#e4e4e7}a:hover{color:#fff}
+button{font-family:inherit}
+button:focus-visible,a:focus-visible{outline:2px solid #e4e4e7;outline-offset:3px}
+@media (max-width:640px){h1{font-size:40px!important}#panel{padding:14px!important}section{padding-left:20px!important;padding-right:20px!important}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="text-zinc-400 antialiased flex flex-col min-h-screen">
+<body>
 
-    <!-- NAVBAR -->
-    <header class="fixed top-0 w-full z-50 bg-[#0d0d0d]/80 backdrop-blur-md border-b border-white/[0.05]">
-        <div class="max-w-5xl mx-auto px-6 h-16 flex items-center justify-between">
-            <a href="#" class="text-zinc-100 font-semibold tracking-tighter text-base hover:opacity-70 transition-opacity">
-                YOTHAM
-            </a>
-            <nav class="flex items-center gap-6 text-sm font-medium">
-                <a href="#projets" class="hover:text-zinc-100 transition-colors">Projets</a>
-                <a href="#competences" class="hover:text-zinc-100 transition-colors">Compétences</a>
-                <a href="#contact" class="hover:text-zinc-100 transition-colors">Contact</a>
-            </nav>
-        </div>
-    </header>
+<div style="background:#0b0b0c;color:#a1a1aa;font-family:Inter,sans-serif;min-height:2400px">
 
-    <main class="flex-grow max-w-5xl mx-auto w-full px-6 pt-32 pb-24 flex flex-col gap-32">
+  <header style="max-width:1120px;margin:0 auto;padding:22px 32px;box-sizing:border-box;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+    <span style="font-family:'Space Grotesk',sans-serif;color:#fafafa;font-weight:700;font-size:18px;letter-spacing:-0.01em">Yotham Pinto Monteiro</span>
+    <nav aria-label="Sections" style="display:flex;flex-wrap:wrap;gap:22px;font-size:14px;font-weight:500">
+      <a href="#realisations" style="color:#a1a1aa;text-decoration:none">Réalisations</a>
+      <a href="#competences" style="color:#a1a1aa;text-decoration:none">Compétences</a>
+      <a href="#contact" style="color:#a1a1aa;text-decoration:none">Contact</a>
+    </nav>
+  </header>
 
-        <!-- HERO -->
-        <section class="reveal pt-12 pb-8 sm:pt-24 sm:pb-16 flex flex-col items-start">
-            <h1 class="sm:text-5xl md:text-6xl leading-tight text-4xl font-semibold text-zinc-100 tracking-tighter mb-6">Yotham Pinto Monteiro</h1>
-            <p class="text-lg sm:text-xl text-zinc-400 max-w-2xl leading-relaxed mb-10">
-                Développeur, entrepreneur et data —<br class="hidden sm:block"> 
-                je passe de l'idée au produit en production.
-            </p>
-            <div class="flex flex-wrap items-center gap-4">
-                <a href="#projets" class="inline-flex items-center gap-2 bg-zinc-100 hover:bg-white text-[#0d0d0d] font-medium text-sm px-6 py-3 rounded-full transition-colors">
-                    Voir mes projets
-                </a>
-                <a href="#contact" class="inline-flex items-center gap-2 bg-transparent border border-white/10 hover:bg-white/5 text-zinc-100 font-medium text-sm px-6 py-3 rounded-full transition-colors">
-                    Me contacter
-                </a>
-            </div>
-        </section>
+  <section style="max-width:1120px;margin:0 auto;padding:80px 32px 56px;box-sizing:border-box">
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px">
+      <span style="display:inline-flex;align-items:center;gap:8px;border:1px solid #27272a;border-radius:999px;padding:7px 14px;font-size:13px;color:#d4d4d8"><span style="width:8px;height:8px;border-radius:50%;background:#3b82f6"></span>GLPI</span>
+      <span style="display:inline-flex;align-items:center;gap:8px;border:1px solid #27272a;border-radius:999px;padding:7px 14px;font-size:13px;color:#d4d4d8"><span style="width:8px;height:8px;border-radius:50%;background:#00c896"></span>Qlik Sense</span>
+      <span style="display:inline-flex;align-items:center;gap:8px;border:1px solid #27272a;border-radius:999px;padding:7px 14px;font-size:13px;color:#d4d4d8"><span style="width:8px;height:8px;border-radius:50%;background:#F97316"></span>Produit personnel</span>
+    </div>
+    <h1 style="margin:0;font-family:'Space Grotesk',sans-serif;color:#fafafa;font-size:60px;line-height:1.04;letter-spacing:-0.035em;font-weight:700;max-width:1040px">Expert technique GLPI et Qlik Sense.</h1>
+    <p style="margin:26px 0 0;font-size:20px;line-height:1.6;max-width:700px;color:#a1a1aa">Je mets en place GLPI chez des collectivités et des entreprises, du cadrage du besoin à la formation des équipes. J'interviens chez STERE Informatique, intégrateur GLPI et Qlik, en Île-de-France.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:34px">
+      <a href="#realisations" style="background:#fafafa;color:#0b0b0c;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none">Voir mes réalisations</a>
+      <a href="https://www.linkedin.com/in/yotham-pinto" style="border:1px solid #3f3f46;color:#fafafa;padding:14px 22px;border-radius:10px;font-weight:600;text-decoration:none">LinkedIn</a>
+    </div>
+  </section>
 
-        <!-- SECTION PROJETS (OVERVIEW) -->
-        <section id="projets" class="reveal scroll-mt-32">
-            <h2 class="text-2xl text-zinc-100 font-semibold tracking-tight mb-8">Projets</h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- CARD 1: Mon Salon Fidèle -->
-                <div class="group relative block bg-[#fdf6ec] rounded-3xl p-8 sm:p-10 transition-transform hover:-translate-y-1 duration-300">
-                    <a href="#monsalonfidele" class="absolute inset-0 z-0 rounded-3xl" aria-label="Voir le détail de Mon Salon Fidèle"></a>
-                    <div class="relative z-10 pointer-events-none flex flex-col h-full">
-                        <span class="inline-flex items-center gap-2 text-xs font-semibold text-[#F97316] mb-6 uppercase tracking-widest bg-[#F97316]/10 px-3 py-1.5 rounded-full w-max">
-                            SaaS · Entrepreneuriat
-                        </span>
-                        <h3 class="text-xl sm:text-2xl text-[#1a1a1a] font-semibold tracking-tight mb-4 group-hover:text-[#F97316] transition-colors">
-                            Mon Salon Fidèle
-                        </h3>
-                        <p class="text-sm sm:text-base text-[#1a1a1a]/80 leading-relaxed mb-8">
-                            Plateforme SaaS de fidélisation client pour salons de coiffure, barbiers et instituts de beauté. Backend Node.js, Airtable, automatisations Make.
-                        </p>
-                        <div class="flex items-center justify-between text-[#1a1a1a] font-medium text-sm mt-auto pointer-events-auto">
-                            <span class="flex items-center gap-2">
-                                <iconify-icon icon="solar:link-linear" width="1.2em" height="1.2em" class="pointer-events-none"></iconify-icon>
-                                <a href="https://monsalonfidele.com" target="_blank" rel="noopener noreferrer" class="relative z-20 hover:text-[#F97316] hover:underline underline-offset-4 transition-colors">
-                                    monsalonfidele.com
-                                </a>
-                            </span>
-                            <iconify-icon icon="solar:arrow-right-linear" width="1.5em" height="1.5em" class="transform group-hover:translate-x-1 transition-transform pointer-events-none"></iconify-icon>
-                        </div>
-                    </div>
-                </div>
+  <section aria-label="En chiffres" style="max-width:1120px;margin:0 auto;padding:0 32px 72px;box-sizing:border-box">
+    <div style="display:flex;flex-wrap:wrap;border:1px solid #1f1f23;border-radius:18px;overflow:hidden">
+      <div style="flex:1 1 170px;padding:24px 24px;border-right:1px solid #1f1f23"><p style="margin:0;font-family:'Space Grotesk',sans-serif;color:#fafafa;font-size:34px;font-weight:600">4 594</p><p style="margin:6px 0 0;font-size:14px">tickets repris d'un ancien GLPI</p></div>
+      <div style="flex:1 1 170px;padding:24px 24px;border-right:1px solid #1f1f23"><p style="margin:0;font-family:'Space Grotesk',sans-serif;color:#fafafa;font-size:34px;font-weight:600">38</p><p style="margin:6px 0 0;font-size:14px">lieux paramétrés pour un réseau de transport</p></div>
+      <div style="flex:1 1 170px;padding:24px 24px;border-right:1px solid #1f1f23"><p style="margin:0;font-family:'Space Grotesk',sans-serif;color:#fafafa;font-size:34px;font-weight:600">27</p><p style="margin:6px 0 0;font-size:14px">formulaires conçus pour un portail de support</p></div>
+      <div style="flex:1 1 170px;padding:24px 24px"><p style="margin:0;font-family:'Space Grotesk',sans-serif;color:#fafafa;font-size:34px;font-weight:600">2 jours</p><p style="margin:6px 0 0;font-size:14px">de formation Qlik Sense co-animée</p></div>
+    </div>
+  </section>
 
-                <!-- CARD 2: Qlik Sense -->
-                <a href="#qlik" class="group block bg-[#111111] border border-white/[0.05] rounded-3xl p-8 sm:p-10 transition-transform hover:-translate-y-1 duration-300">
-                    <span class="inline-flex items-center gap-2 text-xs font-semibold text-[#00c896] mb-6 uppercase tracking-widest bg-[#00c896]/10 px-3 py-1.5 rounded-full">
-                        Data & BI · Qlik Sense
-                    </span>
-                    <h3 class="text-xl sm:text-2xl text-zinc-100 font-semibold tracking-tight mb-4 group-hover:text-[#00c896] transition-colors">
-                        Formation & démonstration <br>Qlik Sense
-                    </h3>
-                    <p class="text-sm sm:text-base text-zinc-400 leading-relaxed mb-8">
-                        Dashboard sur données réelles d'une fédération sportive nationale. Modèle de données, cartes géographiques, Set Analysis.
-                    </p>
-                    <div class="flex items-center justify-between text-zinc-300 font-medium text-sm mt-auto">
-                        <span>Voir le projet</span>
-                        <iconify-icon icon="solar:arrow-right-linear" width="1.5em" height="1.5em" class="transform group-hover:translate-x-1 transition-transform"></iconify-icon>
-                    </div>
-                </a>
+  <section id="realisations" style="max-width:1120px;margin:0 auto;padding:0 32px 80px;box-sizing:border-box">
+    <h2 style="margin:0 0 8px;font-family:'Space Grotesk',sans-serif;color:#fafafa;font-size:36px;letter-spacing:-0.02em">Réalisations</h2>
+    <p style="margin:0 0 28px;font-size:16px">Choisissez un domaine, puis ouvrez une réalisation pour voir le contexte et ce que j'ai fait.</p>
 
-                <!-- CARD 3: GLPI — pleine largeur sur mobile, moitié sur md -->
-                <a href="#glpi" class="group block bg-[#0f1623] border border-[#3b82f6]/20 rounded-3xl p-8 sm:p-10 transition-transform hover:-translate-y-1 duration-300 md:col-span-2 lg:col-span-1">
-                    <span class="inline-flex items-center gap-2 text-xs font-semibold text-[#3b82f6] mb-6 uppercase tracking-widest bg-[#3b82f6]/10 px-3 py-1.5 rounded-full">
-                        Support & ITSM · GLPI
-                    </span>
-                    <h3 class="text-xl sm:text-2xl text-zinc-100 font-semibold tracking-tight mb-4 group-hover:text-[#3b82f6] transition-colors">
-                        Paramétrage complet de GLPI <br>pour LA CROIX SAVAC
-                    </h3>
-                    <p class="text-sm sm:text-base text-zinc-400 leading-relaxed mb-8">
-                        Mise en place de la gestion de tickets pour un opérateur de transport régional : catégories, groupes, règles d'attribution, notifications et SLA.
-                    </p>
-                    <div class="flex items-center justify-between text-zinc-300 font-medium text-sm mt-auto">
-                        <span>Voir le projet</span>
-                        <iconify-icon icon="solar:arrow-right-linear" width="1.5em" height="1.5em" class="transform group-hover:translate-x-1 transition-transform"></iconify-icon>
-                    </div>
-                </a>
-            </div>
-        </section>
+    <div id="tabs" role="tablist" aria-label="Domaines" style="display:flex;flex-wrap:wrap;gap:14px;margin-bottom:28px"></div>
+    <div id="panel" role="tabpanel" style="border-radius:22px;padding:28px"></div>
+  </section>
 
-        <!-- DÉTAIL PROJET 1 — MON SALON FIDÈLE -->
-        <section id="monsalonfidele" class="reveal scroll-mt-32">
-            <div class="mb-10 flex flex-col items-start">
-                <h2 class="text-2xl sm:text-3xl text-zinc-100 font-semibold tracking-tight leading-tight mb-6">
-                    Mon Salon Fidèle — <br class="hidden sm:block">
-                    <span class="text-zinc-500 font-medium">Plateforme SaaS de fidélisation client</span>
-                </h2>
-                <a href="https://monsalonfidele.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[#F97316]/10 hover:bg-[#F97316]/20 text-[#F97316] border border-[#F97316]/20 font-medium text-sm px-4 py-2 rounded-lg transition-colors">
-                    <iconify-icon icon="solar:global-linear" width="1.2em" height="1.2em"></iconify-icon>
-                    monsalonfidele.com
-                    <iconify-icon icon="solar:arrow-right-up-linear" width="1.2em" height="1.2em"></iconify-icon>
-                </a>
-            </div>
+  <section id="competences" style="max-width:1120px;margin:0 auto;padding:0 32px 80px;box-sizing:border-box">
+    <h2 style="margin:0 0 28px;font-family:'Space Grotesk',sans-serif;color:#fafafa;font-size:36px;letter-spacing:-0.02em">Compétences</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:16px">
+      <div style="flex:1 1 260px;box-sizing:border-box;border:1px solid #1f1f23;border-radius:18px;padding:26px;border-top:3px solid #3b82f6">
+        <h3 style="margin:0 0 14px;color:#fafafa;font-size:18px">GLPI</h3>
+        <p style="margin:0;line-height:1.7;font-size:15px">Entités, profils et droits · catalogue de services et formulaires · règles d'attribution · notifications et délais · connexion Microsoft Entra ID · agent d'inventaire · reprise de données par l'API</p>
+      </div>
+      <div style="flex:1 1 260px;box-sizing:border-box;border:1px solid #1f1f23;border-radius:18px;padding:26px;border-top:3px solid #00c896">
+        <h3 style="margin:0 0 14px;color:#fafafa;font-size:18px">Qlik Sense</h3>
+        <p style="margin:0;line-height:1.7;font-size:15px">Modèle de données · scripts de chargement · cartes et dimensions hiérarchiques · filtres · Set Analysis · formation des utilisateurs</p>
+      </div>
+      <div style="flex:1 1 260px;box-sizing:border-box;border:1px solid #1f1f23;border-radius:18px;padding:26px;border-top:3px solid #F97316">
+        <h3 style="margin:0 0 14px;color:#fafafa;font-size:18px">Projet et produit</h3>
+        <p style="margin:0;line-height:1.7;font-size:15px">Cadrage avec le client · documentation et guides · formation · automatisation avec Make · Airtable</p>
+      </div>
+    </div>
+  </section>
 
-            <div class="space-y-10">
-                <article class="space-y-4">
-                    <h3 class="text-lg text-zinc-100 font-semibold tracking-tight flex items-center gap-2">
-                        <iconify-icon icon="solar:lightbulb-bolt-linear" class="text-[#F97316]"></iconify-icon>
-                        Contexte & idée
-                    </h3>
-                    <div class="text-sm sm:text-base leading-relaxed space-y-4 text-zinc-400">
-                        <p>
-                            Mon Salon Fidèle est une plateforme SaaS de fidélisation client que j'ai conçue et développée pour les salons de coiffure, barbiers et instituts de beauté.
-                        </p>
-                        <p>
-                            L'idée vient d'un constat du terrain : ma sœur est coiffeuse indépendante, et comme beaucoup de salons, elle gérait ses clients à la main — cartes papier, relances oubliées, aucune visibilité sur qui revenait ou non. J'ai voulu résoudre ce problème concrètement : une solution qui automatise la fidélisation, centralise les données clients et permet de communiquer de façon ciblée, sans effort quotidien pour le salon.
-                        </p>
-                        <p>
-                            Projet conçu et développé seul depuis plus de six mois, aujourd'hui en production.
-                        </p>
-                    </div>
-                </article>
+  <section id="contact" style="max-width:1120px;margin:0 auto;padding:0 32px 96px;box-sizing:border-box">
+    <div style="border:1px solid #27272a;border-radius:22px;padding:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+      <div style="flex:1 1 380px">
+        <h2 style="margin:0 0 10px;font-family:'Space Grotesk',sans-serif;color:#fafafa;font-size:30px;letter-spacing:-0.02em">Un projet GLPI ou Qlik ?</h2>
+        <p style="margin:0;font-size:16px;line-height:1.6">Le plus simple est de m'écrire sur LinkedIn.</p>
+      </div>
+      <a href="https://www.linkedin.com/in/yotham-pinto" style="background:#fafafa;color:#0b0b0c;padding:15px 24px;border-radius:10px;font-weight:600;text-decoration:none">M'écrire sur LinkedIn</a>
+    </div>
+  </section>
+</div>
 
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <article class="bg-white/[0.02] border border-white/[0.05] p-6 sm:p-8 rounded-2xl">
-                        <h3 class="text-lg text-zinc-100 font-semibold tracking-tight mb-4 flex items-center gap-2">
-                            <iconify-icon icon="solar:widget-add-linear" class="text-[#F97316]"></iconify-icon>
-                            Ce que fait la plateforme
-                        </h3>
-                        <ul class="space-y-4 text-sm sm:text-base">
-                            <li class="flex items-start gap-3">
-                                <iconify-icon icon="solar:star-fall-linear" class="mt-1 text-zinc-500 flex-shrink-0"></iconify-icon>
-                                <span><strong class="text-zinc-200 font-medium">Programme de fidélité digital :</strong> points par visite ou cadeaux surprises, QR code unique par client, récompenses débloquées automatiquement. Plus de carte papier perdue.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <iconify-icon icon="solar:users-group-two-rounded-linear" class="mt-1 text-zinc-500 flex-shrink-0"></iconify-icon>
-                                <span><strong class="text-zinc-200 font-medium">CRM centralisé :</strong> base clients complète avec historique des visites, solde de points en temps réel, segmentation automatique (actifs, inactifs, nouveaux).</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <iconify-icon icon="solar:plain-linear" class="mt-1 text-zinc-500 flex-shrink-0"></iconify-icon>
-                                <span><strong class="text-zinc-200 font-medium">Marketing ciblé :</strong> campagnes Email, SMS et WhatsApp envoyées selon des segments précis (clients inactifs, anniversaires, première visite…).</span>
-                            </li>
-                        </ul>
-                    </article>
+<script>
+(function(){
+  var S={domain:'glpi',open:'lcs'};
+    const themes = {
+      glpi: { color: '#3b82f6', accentText: '#7aa7f7', tabBg: '#0f1623', panelBg: '#0c111b', panelBorder: 'rgba(59,130,246,0.22)', cardBg: '#111a2b', cardBorder: 'rgba(59,130,246,0.22)', text: '#f4f4f5', muted: '#a1a1aa', chipBg: 'rgba(59,130,246,0.14)' },
+      qlik: { color: '#00c896', accentText: '#3fdcb0', tabBg: '#0c1a16', panelBg: '#0a1512', panelBorder: 'rgba(0,200,150,0.22)', cardBg: '#0f211b', cardBorder: 'rgba(0,200,150,0.22)', text: '#f4f4f5', muted: '#a1a1aa', chipBg: 'rgba(0,200,150,0.14)' },
+      msf: { color: '#F97316', accentText: '#b4500b', tabBg: '#1a120b', panelBg: '#fdf6ec', panelBorder: '#f1e2cb', cardBg: '#fffaf3', cardBorder: '#efdcc0', text: '#1c1917', muted: '#57534e', chipBg: 'rgba(249,115,22,0.12)' }
+    };
+    const data = {
+      glpi: { label: 'Mise en place de GLPI', kicker: 'SUPPORT ET ITSM', intro: 'Mon terrain principal. Chaque mission suit le même fil : comprendre le besoin, paramétrer, connecter, former, puis accompagner.', items: [
+        { id: 'lcs', tag: 'Mobilité · GLPI 11 sur cloud privé', title: 'La Croix Savac', summary: 'Passage d\u2019un ancien GLPI installé en interne à un GLPI 11 hébergé, avec reprise de l\u2019historique.', context: 'Une société de mobilité, issue de deux entreprises fondées en 1937 et 1953, veut plus de fonctionnalités et pouvoir étendre GLPI à d\u2019autres services.', tools: ['GLPI 11', 'Microsoft Entra ID', 'Agent GLPI', 'API GLPI'], did: ['Catégories, formulaires, profils et groupes', 'Règles d\u2019attribution automatique et notifications', 'Connexion par les comptes Microsoft et agent d\u2019inventaire, 38 lieux', 'Reprise de 4 594 tickets et 383 utilisateurs par l\u2019API : essais, pilote, chargement complet, contrôle'] },
+        { id: 'coop', tag: 'Logement social · GLPI 11 Cloud', title: 'Coop\u2019Ivry Habitat', summary: 'Partir de zéro : aucun outil de ticketing ni de gestion de parc avant GLPI.', context: 'Une coopérative HLM d\u2019Ivry-sur-Seine, fondée en 1923, 130 collaborateurs. Objectif : centraliser les demandes qui arrivent par plusieurs canaux et inventorier tout le matériel.', tools: ['GLPI 11', 'Annuaire', 'Agent GLPI', 'API GLPI'], did: ['Ticketing et formulaires : assistance, arrivées et départs', 'Gestion de parc et inventaire', 'Import des utilisateurs de l\u2019annuaire et des lieux', 'Réponses aux questions de l\u2019équipe après la mise en place'] },
+        { id: 'sg', tag: 'Collectivité · GLPI 11 Cloud', title: 'Ville de Saint-Gratien', summary: 'Un outil unique pour le support informatique d\u2019une ville de 21 000 habitants.', context: 'Une commune du Val-d\u2019Oise veut gagner en efficacité en automatisant certains processus et mieux suivre les demandes.', tools: ['GLPI 11', 'Microsoft Entra ID', 'Office 365', 'Agent GLPI'], did: ['Entités, lieux, profils, catégories d\u2019incidents et de demandes', 'Formulaires du portail et page d\u2019accueil adaptée', 'Règles d\u2019affectation, messagerie et notifications', 'Connexion Entra ID, agent d\u2019inventaire et guide de déploiement pour leur équipe'] },
+        { id: 'joa', tag: 'Entreprise · GLPI sur serveur', title: 'Groupe de haute joaillerie', summary: 'Installation du serveur et de GLPI, puis préparation de GLPI 12.', context: 'Un groupe qui remplace ses outils de ticketing par un GLPI installé sur ses propres serveurs.', tools: ['GLPI 11 et 12', 'Linux', 'Plugins'], did: ['Installation du serveur et de GLPI', 'Mise en place prévue au contrat', 'Préparation du passage à GLPI 12 et séance de prise en main pour l\u2019équipe'] },
+        { id: 'stere', tag: 'Interne · STERE Informatique', title: 'Portail de support de STERE', summary: 'Le point d\u2019entrée des clients de STERE pour toutes leurs demandes.', context: 'STERE voulait que ses clients passent par un portail unique plutôt que par mail.', tools: ['GLPI', 'Formulaires', 'Tableaux de bord'], did: ['6 rubriques et 27 formulaires', 'Délais internes avec alerte en cas de dépassement', 'Tableau de bord de suivi', 'Document d\u2019accueil pour les clients'] }
+      ] },
+      qlik: { label: 'Data avec Qlik Sense', kicker: 'DATA ET BI', intro: 'Rendre les données lisibles : un modèle propre, des tableaux de bord clairs, et des utilisateurs formés.', items: [
+        { id: 'fed', tag: 'Formation · tableau de bord', title: 'Fédération sportive nationale', summary: 'Deux jours de formation, puis un tableau de bord sur leurs propres données.', context: 'Jour 1 : formation à Qlik Sense. Jour 2 : démonstration d\u2019un tableau de bord construit sur les vraies données de la fédération.', tools: ['Qlik Sense', 'Set Analysis', 'Cartes'], did: ['Co-animation des deux jours de formation', 'Modèle de données : clubs, adhérents, saisons', 'Cartes par région et département, filtres', 'Incohérences mises en évidence dans leurs données'], note: 'La partie cartes a particulièrement retenu leur attention.' },
+        { id: 'audit', tag: 'Audit · grand compte', title: 'Audit d\u2019applications Qlik Sense', summary: 'Documentation d\u2019applications avant une migration vers Power BI.', context: 'Un grand compte prépare le passage de ses applications Qlik Sense vers Power BI et doit savoir ce qu\u2019elles contiennent.', tools: ['Qlik Sense', 'Scripts de chargement'], did: ['Description des tableaux de bord : objectifs, dimensions, mesures', 'Scripts de chargement : fichiers hétérogènes, doublons'] }
+      ] },
+      msf: { label: 'Mon Salon Fidèle', kicker: 'PRODUIT PERSONNEL', intro: 'Un produit que j\u2019ai imaginé et construit moi-même, de l\u2019idée à la mise en ligne.', items: [
+        { id: 'msf', tag: 'Projet personnel · depuis 2025', title: 'Mon Salon Fidèle', summary: 'La fidélisation pour salons de coiffure et de beauté, sans carte papier.', context: 'Ma sœur est coiffeuse indépendante. Comme beaucoup de salons, elle suivait ses clientes avec des cartes papier et sa mémoire.', tools: ['Node.js', 'Airtable', 'Make', 'QR code'], did: ['Programme de fidélité par QR code', 'Suivi des clients et de leurs visites', 'Messages automatiques : bienvenue, relance, anniversaire'], note: 'Ce que j\u2019en retiens : construire ne suffit pas, il faut aller chercher ses clients.' }
+      ] }
+    };
+    const order = ['glpi', 'qlik', 'msf'];
 
-                    <article class="bg-white/[0.02] border border-white/[0.05] p-6 sm:p-8 rounded-2xl">
-                        <h3 class="text-lg text-zinc-100 font-semibold tracking-tight mb-4 flex items-center gap-2">
-                            <iconify-icon icon="solar:rocket-linear" class="text-[#F97316]"></iconify-icon>
-                            Stade actuel
-                        </h3>
-                        <ul class="space-y-3 text-sm sm:text-base">
-                            <li class="flex items-center gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#F97316] flex-shrink-0"></div>
-                                <span class="text-zinc-300">Plateforme en production, accessible en ligne</span>
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#F97316] flex-shrink-0"></div>
-                                <span class="text-zinc-300">Architecture conçue pour plusieurs milliers de salons</span>
-                            </li>
-                            <li class="flex items-center gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-zinc-600 flex-shrink-0"></div>
-                                <span class="text-zinc-300">Phase de prospection en cours</span>
-                            </li>
-                        </ul>
-                    </article>
-                </div>
-
-                <article class="relative pl-6 sm:pl-8 border-l border-white/[0.05]">
-                    <h3 class="text-lg text-zinc-100 font-semibold tracking-tight mb-4">Stack technique</h3>
-                    <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3 text-sm sm:text-base">
-                        <li class="flex items-start gap-3">
-                            <iconify-icon icon="solar:server-square-linear" class="mt-1 text-zinc-500 flex-shrink-0"></iconify-icon>
-                            <span><strong class="text-zinc-200 font-medium">Backend :</strong> Node.js avec API REST, hébergé sur Render.com</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <iconify-icon icon="solar:database-linear" class="mt-1 text-zinc-500 flex-shrink-0"></iconify-icon>
-                            <span><strong class="text-zinc-200 font-medium">Base de données :</strong> Airtable — 18 tables interconnectées (clients, salons, programmes fidélité, historique, campagnes, récompenses, tokens…)</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <iconify-icon icon="solar:shield-keyhole-linear" class="mt-1 text-zinc-500 flex-shrink-0"></iconify-icon>
-                            <span><strong class="text-zinc-200 font-medium">Sécurité :</strong> JWT tokens, tokens uniques par salon, HTTPS, RGPD compliant</span>
-                        </li>
-                    </ul>
-                </article>
-
-                <div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Node.js</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">API REST</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Airtable</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Make</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">MailerLite</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">JWT</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">QR Code dynamique</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Render.com</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">HTML/CSS/JS</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <hr class="border-white/[0.05]">
-
-        <!-- DÉTAIL PROJET 2 — QLIK SENSE -->
-        <section id="qlik" class="reveal scroll-mt-32">
-            <div class="mb-10">
-                <h2 class="text-2xl sm:text-3xl text-zinc-100 font-semibold tracking-tight leading-tight">
-                    Formation & démonstration Qlik Sense — <br class="hidden sm:block">
-                    <span class="text-zinc-500 font-medium">Fédération sportive nationale</span>
-                </h2>
-            </div>
-
-            <div class="space-y-10">
-                <article class="space-y-4">
-                    <h3 class="text-lg text-zinc-100 font-semibold tracking-tight flex items-center gap-2">
-                        <iconify-icon icon="solar:target-linear" class="text-[#00c896]"></iconify-icon>
-                        Contexte & objectif
-                    </h3>
-                    <div class="text-sm sm:text-base leading-relaxed space-y-4 text-zinc-400">
-                        <p>
-                            Dans le cadre d'un stage chez Stere Informatique, j'ai participé à une formation Qlik Sense de deux jours organisée pour une fédération sportive nationale française. Avec une collaboratrice de Stere Informatique, nous avons animé les deux jours ensemble :
-                        </p>
-                        <ul class="list-none space-y-2 pl-2">
-                            <li class="flex items-start gap-3">
-                                <iconify-icon icon="solar:calendar-date-linear" class="mt-1 text-zinc-500 flex-shrink-0"></iconify-icon>
-                                <span><strong class="text-zinc-200 font-medium">Jour 1 :</strong> formation classique Qlik Sense, sur les données internes de Stere Informatique.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <iconify-icon icon="solar:presentation-graph-linear" class="mt-1 text-zinc-500 flex-shrink-0"></iconify-icon>
-                                <span><strong class="text-zinc-200 font-medium">Jour 2 :</strong> présentation d'un dashboard complet construit sur les vraies données de la fédération, pour leur montrer concrètement ce que Qlik peut apporter à leur organisation.</span>
-                            </li>
-                        </ul>
-                        <p>
-                            L'objectif était de démontrer l'impact de Qlik sur leurs propres données : visualiser la répartition de leurs clubs et adhérents sur le territoire, filtrer par saison, naviguer de la région jusqu'au département.
-                        </p>
-                    </div>
-                </article>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                    <article class="bg-white/[0.02] border border-white/[0.05] p-6 sm:p-8 rounded-2xl">
-                        <h3 class="text-lg text-zinc-100 font-semibold tracking-tight mb-4 flex items-center gap-2">
-                            <iconify-icon icon="solar:database-linear" class="text-[#00c896]"></iconify-icon>
-                            Données & modèle de données
-                        </h3>
-                        <ul class="space-y-4 text-sm sm:text-base">
-                            <li class="flex items-start gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 flex-shrink-0"></div>
-                                <span><strong class="text-zinc-200 font-medium">Clubs / organisations :</strong> clubs affiliés, rattachés à des comités départementaux et régionaux.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 flex-shrink-0"></div>
-                                <span><strong class="text-zinc-200 font-medium">Adhérents / licenciés :</strong> individus distincts de leurs adhésions, pour analyser le nombre de personnes et leur répartition multi-saisons.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-zinc-600 mt-2 flex-shrink-0"></div>
-                                <span><strong class="text-zinc-200 font-medium">Saisons :</strong> données disponibles depuis 2000, exploitables à partir de 2016.</span>
-                            </li>
-                        </ul>
-                    </article>
-
-                    <article class="bg-white/[0.02] border border-white/[0.05] p-6 sm:p-8 rounded-2xl">
-                        <h3 class="text-lg text-zinc-100 font-semibold tracking-tight mb-4 flex items-center gap-2">
-                            <iconify-icon icon="solar:code-square-linear" class="text-[#00c896]"></iconify-icon>
-                            Script & transformations clés
-                        </h3>
-                        <ul class="space-y-4 text-sm sm:text-base">
-                            <li class="flex items-start gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#00c896]/50 mt-2 flex-shrink-0"></div>
-                                <span><strong class="text-zinc-200 font-medium">Table Season :</strong> créée via script, ne conservant que les saisons à partir de 2016. Génération d'un champ numérique de saison pour tris et comparaisons chronologiques.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#00c896]/50 mt-2 flex-shrink-0"></div>
-                                <span><strong class="text-zinc-200 font-medium">Table Département (LOAD INLINE) :</strong> table de référence avec noms normalisés, pour que Qlik reconnaisse correctement les départements français sur la carte.</span>
-                            </li>
-                            <li class="flex items-start gap-3">
-                                <div class="w-1.5 h-1.5 rounded-full bg-[#00c896]/50 mt-2 flex-shrink-0"></div>
-                                <span><strong class="text-zinc-200 font-medium">Gestion des ambiguïtés géographiques :</strong> certains départements reconnus hors de France. Résolu en paramétrant le pays à 'fr' et la région administrative dans les options de carte Qlik.</span>
-                            </li>
-                        </ul>
-                    </article>
-                </div>
-
-                <article class="relative pl-6 sm:pl-8 border-l border-white/[0.05]">
-                    <h3 class="text-lg text-zinc-100 font-semibold tracking-tight mb-4">Visualisations & analyses</h3>
-                    <p class="text-sm sm:text-base mb-4">La section cartographique a particulièrement retenu l'attention de la fédération, avec deux cartes complémentaires :</p>
-                    <ul class="list-none space-y-3 mb-4 text-sm sm:text-base">
-                        <li class="flex items-start gap-3">
-                            <iconify-icon icon="solar:map-point-linear" class="mt-1 text-zinc-500"></iconify-icon>
-                            <span><strong class="text-zinc-200 font-medium">Carte 1 : Répartition des clubs par région / département —</strong> dimension hiérarchique permettant de naviguer du niveau régional jusqu'au département.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <iconify-icon icon="solar:users-group-two-rounded-linear" class="mt-1 text-zinc-500"></iconify-icon>
-                            <span><strong class="text-zinc-200 font-medium">Carte 2 : Répartition des adhérents par département —</strong> visualisation directement au niveau départemental.</span>
-                        </li>
-                    </ul>
-                    <p class="text-sm sm:text-base">Le dashboard intègre des filtres interactifs (club, type, saison, région, département, produit) pour naviguer librement dans les données.</p>
-                </article>
-
-                <article class="p-6 sm:p-8 rounded-2xl bg-gradient-to-b from-white/[0.03] to-transparent border border-white/[0.05]">
-                    <h3 class="text-lg text-zinc-100 font-semibold tracking-tight mb-3 flex items-center gap-2">
-                        <iconify-icon icon="solar:star-linear" class="text-zinc-300"></iconify-icon>
-                        Impact & retour
-                    </h3>
-                    <p class="text-sm sm:text-base leading-relaxed">
-                        En travaillant sur les données réelles, nous avons mis en évidence des incohérences (saisons incomplètes avant 2016, noms non standardisés), permettant à la fédération de prendre conscience de l'état de leur base. La fédération a exprimé sa satisfaction à l'issue de la démonstration, soulignant leur surprise face au niveau et à l'implication d'un jeune stagiaire.
-                    </p>
-                </article>
-
-                <div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Qlik Sense</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">SQL</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">LOAD INLINE</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Master Items</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Dimension hiérarchique</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Carte Qlik</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Set Analysis</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <hr class="border-white/[0.05]">
-
-        <!-- DÉTAIL PROJET 3 — GLPI / LA CROIX SAVAC -->
-        <section id="glpi" class="reveal scroll-mt-32">
-            <div class="mb-10">
-                <h2 class="text-2xl sm:text-3xl text-zinc-100 font-semibold tracking-tight leading-tight">
-                    Paramétrage complet de GLPI — <br class="hidden sm:block">
-                    <span class="text-zinc-500 font-medium">LA CROIX SAVAC, opérateur de transport régional</span>
-                </h2>
-            </div>
-
-            <div class="space-y-10">
-                <!-- Contexte & objectif -->
-                <article class="space-y-4">
-                    <h3 class="text-lg text-zinc-100 font-semibold tracking-tight flex items-center gap-2">
-                        <iconify-icon icon="solar:target-linear" class="text-[#3b82f6]"></iconify-icon>
-                        Contexte & objectif
-                    </h3>
-                    <div class="text-sm sm:text-base leading-relaxed space-y-4 text-zinc-400">
-                        <p>
-                            Dans le cadre d'un stage chez Stere Informatique, j'ai réalisé le paramétrage complet de GLPI pour le client LA CROIX SAVAC, un opérateur de transport régional.
-                        </p>
-                        <p>
-                            L'objectif était de structurer et d'automatiser entièrement leur gestion de tickets : depuis la création jusqu'à la clôture, en passant par l'attribution automatique, les notifications et les engagements de service (SLA).
-                        </p>
-                    </div>
-                </article>
-
-                <!-- Ce qui a été mis en place -->
-                <article class="bg-white/[0.02] border border-white/[0.05] p-6 sm:p-8 rounded-2xl">
-                    <h3 class="text-lg text-zinc-100 font-semibold tracking-tight mb-6 flex items-center gap-2">
-                        <iconify-icon icon="solar:settings-linear" class="text-[#3b82f6]"></iconify-icon>
-                        Ce qui a été mis en place
-                    </h3>
-                    <ul class="space-y-4 text-sm sm:text-base">
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#3b82f6]/60 mt-2 flex-shrink-0"></div>
-                            <span><strong class="text-zinc-200 font-medium">Création des catégories de tickets, groupes et utilisateurs —</strong> structuration complète de l'organisation interne pour une gestion claire des responsabilités.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#3b82f6]/60 mt-2 flex-shrink-0"></div>
-                            <span><strong class="text-zinc-200 font-medium">Conception des formulaires de tickets —</strong> formulaires adaptés aux besoins du client, avec les champs nécessaires selon le type de demande.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#3b82f6]/60 mt-2 flex-shrink-0"></div>
-                            <span><strong class="text-zinc-200 font-medium">Règles d'attribution automatique —</strong> affectation des tickets au bon groupe selon la catégorie, sans intervention manuelle.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#3b82f6]/60 mt-2 flex-shrink-0"></div>
-                            <span><strong class="text-zinc-200 font-medium">Mise en place des notifications —</strong> alertes automatiques à chaque étape du cycle de vie du ticket (création, mise à jour, résolution, clôture).</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <div class="w-1.5 h-1.5 rounded-full bg-[#3b82f6]/60 mt-2 flex-shrink-0"></div>
-                            <span><strong class="text-zinc-200 font-medium">Définition des SLA et clôture automatique —</strong> engagements de service définis et fermeture automatique des tickets sans réponse après 7 jours.</span>
-                        </li>
-                    </ul>
-                </article>
-
-                <!-- Tags outils -->
-                <div>
-                    <div class="flex flex-wrap gap-2">
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">GLPI</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Gestion de tickets</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Règles d'attribution</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">SLA</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Notifications</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">ITSM</span>
-                        <span class="px-3 py-1.5 text-xs font-medium text-zinc-300 bg-white/[0.03] border border-white/[0.08] rounded-md">Stere Informatique</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- SECTION COMPÉTENCES -->
-        <section id="competences" class="reveal scroll-mt-32">
-            <h2 class="text-2xl text-zinc-100 font-semibold tracking-tight mb-8">Compétences</h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-
-                <!-- Bloc 1 : SaaS & Développement -->
-                <div class="p-6 sm:p-8 rounded-2xl border border-white/[0.05] bg-white/[0.02]">
-                    <div class="w-12 h-12 rounded-xl bg-[#F97316]/10 flex items-center justify-center text-[#F97316] mb-6">
-                        <iconify-icon icon="solar:code-square-linear" width="1.5em" height="1.5em"></iconify-icon>
-                    </div>
-                    <h3 class="text-lg text-zinc-100 font-semibold mb-5 tracking-tight">SaaS & Développement</h3>
-                    <ul class="space-y-3 text-sm sm:text-base text-zinc-400">
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#F97316] flex-shrink-0"></iconify-icon>
-                            Node.js, API REST, JavaScript, HTML/CSS
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#F97316] flex-shrink-0"></iconify-icon>
-                            Tailwind CSS, interfaces responsive
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#F97316] flex-shrink-0"></iconify-icon>
-                            Airtable (18 tables, relations complexes)
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#F97316] flex-shrink-0"></iconify-icon>
-                            Make (automatisations no-code), JWT, Render.com
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#F97316] flex-shrink-0"></iconify-icon>
-                            QR codes dynamiques, segmentation client
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Bloc 2 : Data & BI -->
-                <div class="p-6 sm:p-8 rounded-2xl border border-white/[0.05] bg-white/[0.02]">
-                    <div class="w-12 h-12 rounded-xl bg-[#00c896]/10 flex items-center justify-center text-[#00c896] mb-6">
-                        <iconify-icon icon="solar:pie-chart-2-linear" width="1.5em" height="1.5em"></iconify-icon>
-                    </div>
-                    <h3 class="text-lg text-zinc-100 font-semibold mb-5 tracking-tight">Data & BI</h3>
-                    <ul class="space-y-3 text-sm sm:text-base text-zinc-400">
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#00c896] flex-shrink-0"></iconify-icon>
-                            Qlik Sense — dashboards, Set Analysis, cartes
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#00c896] flex-shrink-0"></iconify-icon>
-                            Modèle de données (tables, clés, relations, LOAD INLINE)
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#00c896] flex-shrink-0"></iconify-icon>
-                            SQL — lecture et chargement de données
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#00c896] flex-shrink-0"></iconify-icon>
-                            Excel — structuration, nettoyage, analyse
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#00c896] flex-shrink-0"></iconify-icon>
-                            Détection d'incohérences et qualité des données
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Bloc 3 : Support & ITSM -->
-                <div class="p-6 sm:p-8 rounded-2xl border border-white/[0.05] bg-white/[0.02]">
-                    <div class="w-12 h-12 rounded-xl bg-[#3b82f6]/10 flex items-center justify-center text-[#3b82f6] mb-6">
-                        <iconify-icon icon="solar:ticket-linear" width="1.5em" height="1.5em"></iconify-icon>
-                    </div>
-                    <h3 class="text-lg text-zinc-100 font-semibold mb-5 tracking-tight">Support & ITSM</h3>
-                    <ul class="space-y-3 text-sm sm:text-base text-zinc-400">
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#3b82f6] flex-shrink-0"></iconify-icon>
-                            GLPI — paramétrage complet de A à Z
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#3b82f6] flex-shrink-0"></iconify-icon>
-                            Création de formulaires de tickets sur mesure
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#3b82f6] flex-shrink-0"></iconify-icon>
-                            Règles d'attribution automatique par catégorie / groupe
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#3b82f6] flex-shrink-0"></iconify-icon>
-                            Notifications à chaque étape du cycle de vie
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-[#3b82f6] flex-shrink-0"></iconify-icon>
-                            Définition des SLA et clôture automatique
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Bloc 4 : Outils & environnement -->
-                <div class="p-6 sm:p-8 rounded-2xl border border-white/[0.05] bg-white/[0.02]">
-                    <div class="w-12 h-12 rounded-xl bg-zinc-800 flex items-center justify-center text-zinc-300 mb-6">
-                        <iconify-icon icon="solar:server-square-linear" width="1.5em" height="1.5em"></iconify-icon>
-                    </div>
-                    <h3 class="text-lg text-zinc-100 font-semibold mb-5 tracking-tight">Outils & environnement</h3>
-                    <ul class="space-y-3 text-sm sm:text-base text-zinc-400">
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-zinc-500 flex-shrink-0"></iconify-icon>
-                            VirtualBox, VMware — virtualisation
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-zinc-500 flex-shrink-0"></iconify-icon>
-                            MailerLite — emailing et campagnes
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-zinc-500 flex-shrink-0"></iconify-icon>
-                            Git — gestion de version basique
-                        </li>
-                        <li class="flex items-center gap-3">
-                            <iconify-icon icon="solar:check-circle-linear" class="text-zinc-500 flex-shrink-0"></iconify-icon>
-                            Linux / Windows Server — environnements courants
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- SECTION CONTACT -->
-        <section class="reveal scroll-mt-32" id="contact">
-            <div class="bg-white/[0.02] border border-white/[0.05] rounded-3xl p-8 sm:p-12 md:p-16 max-w-2xl mx-auto shadow-2xl">
-                <div class="text-center mb-10">
-                    <h2 class="text-xl sm:text-2xl text-zinc-100 font-semibold tracking-tight mb-3">
-                        Vous avez un projet ou une opportunité ?
-                    </h2>
-                    <p class="text-sm sm:text-base text-zinc-400">
-                        Étudiant en Bac Pro CIEL, Île-de-France. Discutons de vos besoins.
-                    </p>
-                </div>
-                
-                <form action="https://formspree.io/f/xdaljlyq" method="POST" class="flex flex-col gap-6">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                        <div class="flex flex-col gap-2">
-                            <label for="name" class="text-xs font-medium text-zinc-300">Prénom & Nom</label>
-                            <input type="text" id="name" name="name" required placeholder="Jean Dupont" class="bg-white/[0.03] border border-white/[0.08] rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 transition-all">
-                        </div>
-                        <div class="flex flex-col gap-2">
-                            <label for="email" class="text-xs font-medium text-zinc-300">Email</label>
-                            <input type="email" id="email" name="email" required placeholder="jean@exemple.com" class="bg-white/[0.03] border border-white/[0.08] rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 transition-all">
-                        </div>
-                    </div>
-                    <div class="flex flex-col gap-2">
-                        <label for="message" class="text-xs font-medium text-zinc-300">Message</label>
-                        <textarea id="message" name="message" rows="5" required placeholder="Bonjour Yotham..." class="bg-white/[0.03] border border-white/[0.08] rounded-xl px-4 py-3 text-sm text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-zinc-500 focus:ring-1 focus:ring-zinc-500 transition-all resize-none"></textarea>
-                    </div>
-                    <button type="submit" class="inline-flex items-center justify-center gap-2 bg-zinc-100 hover:bg-white text-[#0d0d0d] font-medium text-sm px-8 py-3.5 rounded-xl transition-colors mt-2 w-full sm:w-auto self-center">
-                        <iconify-icon icon="solar:plain-linear" width="1.2em" height="1.2em"></iconify-icon>
-                        Envoyer le message
-                    </button>
-                </form>
-            </div>
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="border-t border-white/[0.05] mt-auto">
-        <div class="flex flex-col sm:flex-row text-sm font-medium text-zinc-500 max-w-5xl mr-auto ml-auto pt-8 pr-6 pb-8 pl-6 gap-x-4 gap-y-4 items-center justify-between">
-            <p>© Yotham — Portfolio</p>
-            <a href="mailto:yothampinto230@gmail.com" class="hover:text-zinc-300 transition-colors text-xs">yothampinto230@gmail.com</a>
-            <p>Île-de-France, 2026</p>
-        </div>
-    </footer>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const observerOptions = {
-                root: null,
-                rootMargin: '0px',
-                threshold: 0.1
-            };
-
-            const observer = new IntersectionObserver((entries, observer) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
-                        entry.target.classList.add('active');
-                        observer.unobserve(entry.target);
-                    }
-                });
-            }, observerOptions);
-
-            document.querySelectorAll('.reveal').forEach((element) => {
-                observer.observe(element);
-            });
-        });
-    </script>
-
+  function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function render(){
+    var tabsEl=document.getElementById('tabs'), panel=document.getElementById('panel');
+    tabsEl.innerHTML=order.map(function(k){
+      var th=themes[k], d=data[k], sel=S.domain===k, n=d.items.length;
+      return '<button role="tab" data-k="'+k+'" aria-selected="'+sel+'" style="flex:1 1 240px;text-align:left;cursor:pointer;border-radius:16px;padding:20px 22px;background:'+(sel?th.tabBg:'#111113')+';border:1px solid '+(sel?th.color:'#27272a')+';color:#fafafa">'+
+        '<span style="display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:0.1em;color:'+th.color+'"><span style="width:10px;height:10px;border-radius:50%;background:'+th.color+'"></span>'+esc(d.kicker)+'</span>'+
+        '<span style="display:block;margin-top:12px;font-family:\'Space Grotesk\',sans-serif;font-size:22px;font-weight:600">'+esc(d.label)+'</span>'+
+        '<span style="display:block;margin-top:6px;font-size:14px;color:#a1a1aa">'+(n>1?n+' réalisations':'1 réalisation')+'</span></button>';
+    }).join('');
+    var th=themes[S.domain], cur=data[S.domain];
+    panel.style.background=th.panelBg; panel.style.border='1px solid '+th.panelBorder;
+    var h='<p style="margin:0 0 20px;font-size:15px;line-height:1.6;color:'+th.muted+';max-width:760px">'+esc(cur.intro)+'</p><div style="display:flex;flex-direction:column;gap:12px">';
+    cur.items.forEach(function(m){
+      var open=S.open===m.id;
+      h+='<div style="background:'+th.cardBg+';border:1px solid '+th.cardBorder+';border-radius:16px;overflow:hidden">'+
+      '<button data-m="'+m.id+'" aria-expanded="'+open+'" style="width:100%;display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;text-align:left;cursor:pointer;background:transparent;border:0;padding:22px 24px;color:'+th.text+'">'+
+      '<span style="flex:1 1 380px;display:block"><span style="display:block;font-size:13px;font-weight:600;color:'+th.accentText+'">'+esc(m.tag)+'</span>'+
+      '<span style="display:block;margin-top:6px;font-family:\'Space Grotesk\',sans-serif;font-size:22px;font-weight:600">'+esc(m.title)+'</span>'+
+      '<span style="display:block;margin-top:6px;font-size:15px;line-height:1.55;color:'+th.muted+'">'+esc(m.summary)+'</span></span>'+
+      '<span style="flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;border:1px solid '+th.cardBorder+';border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;color:'+th.accentText+'">'+(open?'Fermer':'Voir le détail')+
+      ' <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" style="transform:rotate('+(open?180:0)+'deg)"><path d="M6 9l6 6 6-6"/></svg></span></button>';
+      if(open){
+        h+='<div style="display:flex;flex-wrap:wrap;gap:24px 40px;padding:4px 24px 26px;border-top:1px solid '+th.cardBorder+';color:'+th.text+'">'+
+        '<div style="flex:1 1 260px;padding-top:20px"><p style="margin:0 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;color:'+th.accentText+'">CONTEXTE</p>'+
+        '<p style="margin:0;font-size:15px;line-height:1.65;color:'+th.muted+'">'+esc(m.context)+'</p>'+
+        '<p style="margin:20px 0 8px;font-size:12px;font-weight:600;letter-spacing:0.1em;color:'+th.accentText+'">OUTILS</p><div style="display:flex;flex-wrap:wrap;gap:8px">'+
+        m.tools.map(function(t){return '<span style="font-size:13px;padding:6px 10px;border-radius:8px;background:'+th.chipBg+';color:'+th.text+'">'+esc(t)+'</span>';}).join('')+'</div></div>'+
+        '<div style="flex:2 1 380px;padding-top:20px"><p style="margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:0.1em;color:'+th.accentText+'">CE QUE J\'AI FAIT</p><ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px">'+
+        m.did.map(function(d){return '<li style="display:flex;gap:12px;font-size:15px;line-height:1.55"><span aria-hidden="true" style="flex:0 0 auto;width:7px;height:7px;border-radius:50%;margin-top:8px;background:'+th.color+'"></span><span>'+esc(d)+'</span></li>';}).join('')+'</ul>'+
+        (m.note?'<p style="margin:18px 0 0;font-size:15px;line-height:1.6;font-style:italic;color:'+th.muted+'">'+esc(m.note)+'</p>':'')+'</div></div>';
+      }
+      h+='</div>';
+    });
+    h+='</div>';
+    if(S.domain==='glpi') h+='<p style="margin:20px 0 0;font-size:15px;line-height:1.6;color:'+th.muted+'">Également : paramétrage complet de GLPI pour une communauté d\'agglomération de 20 communes et pour un revendeur de logiciels présent sur 3 sites.</p>';
+    panel.innerHTML=h;
+  }
+  document.getElementById('tabs').addEventListener('click',function(e){var b=e.target.closest('[data-k]');if(!b)return;var k=b.getAttribute('data-k');S={domain:k,open:data[k].items[0].id};render();});
+  document.getElementById('panel').addEventListener('click',function(e){var b=e.target.closest('[data-m]');if(!b)return;var id=b.getAttribute('data-m');S.open=(S.open===id?null:id);render();});
+  render();
+})();
+</script>
 </body>
 </html>
